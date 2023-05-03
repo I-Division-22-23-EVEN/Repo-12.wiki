@@ -21,8 +21,8 @@
 
 
 ## Problem Definition
-1.1 Design a semi automatic ,compact and light weight ball painter of good quality which is quick enough to make permanant design with coloured inks.
+1.1 Design a semi automatic ,compact and light weight ball painter of good quality which is quick and easy to use to make design with coloured inks.
 
-1.2 Design a semi automatic ,compact and light weight ball painter of good quality which is quick enough to make permanant design with coloured inks..It should be able to make designs on 1 egg of diameter (5-10cm)and with 1 pen at a time and it should be completed under the cost of 5000rs.
+1.2.Design a semi automatic ,compact and light weight ball painter of good quality which is quick and easy to use to make design with coloured inks. It should be able to make designs on 1 egg of diameter (5-10cm)and with 1 pen at a time and it should be completed under the cost of 5000rs.
 
-1.3 Design a semi automatic ,compact and light weight ball painter of good quality which is quick enough to make permanant design with coloured inks..It should be able to make designs on 1 egg of diameter (5-10cm)and with 1 pen at a time and it should be completed under the cost of 5000rs.It should be able to make multi pattern water resistant design and should indicate after completion.It should be easy to use and maintain and should be adjustable to various size of the ball.
+1.3 Design a semi automatic ,compact and light weight ball painter of good quality which is quick and easy to use to make design with coloured inks.It should be able to make designs on 1 egg of diameter (5-10cm)and with 1 pen at a time and it should be completed under the cost of 5000rs.It should be able to make multi pattern and should indicate after completion. It should be adjustable to various size of the ball should have ON/OFF switch to control.
