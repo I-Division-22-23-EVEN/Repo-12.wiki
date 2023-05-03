@@ -12,9 +12,8 @@
 |9|What should be the maximum time taken to paint one ball\egg?|Quick| yes| |
 |10|What is the signal given by it after completion of painting?|Indication after completion| | yes|
 |11|How many pen it should it can hold ?|1| | | yes |
-|12|What type of ink used?|Water resistant.|  | yes|
-|13|Is product is adjustable to different sizes of a ball|product is adjustable.| | yes|
-|14|What should be the quality of machine?|Quality is good.| yes| |
+|12|Is product is adjustable to different sizes of a ball|product is adjustable.| | yes|
+|13|What should be the quality of machine?|Quality is good.| yes| |
 
 
 
