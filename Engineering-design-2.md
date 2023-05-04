@@ -8,6 +8,8 @@
 |5||On/Off machine|
 
 ## Activity 2 [Function tree]
+![WhatsApp Image 2023-05-03 at 19 47 33](https://user-images.githubusercontent.com/131155340/236210630-4871c330-8186-477b-a1fa-ef6555abf75c.jpg)
+
 
 ## Activity 3 [Morphological chart]
 |Sl no|Subfunctions|Means 1|Means 2|Means 3|Means 4|Means 5|
