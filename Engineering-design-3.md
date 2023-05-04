@@ -1,4 +1,4 @@
-## Activity 1
+## Activity 1 [Weights to objectives]
 
 |Objectives | Weights
 |-- | --
@@ -8,4 +8,6 @@
 |Speed | 8
 |Semi automatic | 7|
 |Quality | 6
+
+## Activity 2 [Pugh chart]
 
