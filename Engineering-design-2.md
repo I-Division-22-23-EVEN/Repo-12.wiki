@@ -8,11 +8,7 @@
 |5||On/Off machine|
 
 ## Activity 2 [Function tree]
-
-
-
-
-
+![ft](https://user-images.githubusercontent.com/130769359/236148853-1195261e-1e0f-49e2-acc1-702dcde3b539.jpeg)
 
 ## Activity 3 [Morphological chart]
 |Sl no|Subfunctions|Means 1|Means 2|Means 3|Means 4|Means 5|
